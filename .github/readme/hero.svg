@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Ficha de corte 001. O fim de um ciclo. O começo de outro. Reaproveita Franca.">
+<defs><pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+  <circle cx="1" cy="1" r=".6" fill="#D9D5C8" opacity=".55"/><circle cx="4" cy="4" r=".4" fill="#D9D5C8" opacity=".4"/>
+</pattern>
+<linearGradient id="couro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A532B"/><stop offset="1" stop-color="#7A3E1D"/></linearGradient>
+</defs>
+<style>
+.in{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.55s}.d3{animation-delay:.95s}.d4{animation-delay:1.3s}
+.tag{transform-origin:960px 40px;animation:swing 5s ease-in-out infinite}
+.stamp{opacity:0;transform-origin:715px 340px;animation:stamp .45s cubic-bezier(.3,1.6,.5,1) 1.9s forwards}
+.cut{stroke-dasharray:12 9;animation:sew 2.2s linear infinite}
+.foot{animation:walk 9s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes stamp{0%{opacity:0;transform:rotate(-9deg) scale(1.9)}100%{opacity:.92;transform:rotate(-9deg) scale(1)}}
+@keyframes sew{to{stroke-dashoffset:-42}}
+@keyframes walk{0%,100%{transform:translateX(0)}50%{transform:translateX(900px)}}
+</style>
+<rect width="1200" height="470" rx="16" fill="#EFE6D2"/>
+<rect width="1200" height="470" rx="16" fill="url(#grain)"/>
+<rect x="14" y="14" width="1172" height="442" rx="10" fill="none" stroke="#0F3D2E" stroke-width="1.5" stroke-dasharray="3 5"/>
+
+<g class="in d1">
+  <rect x="64" y="52" width="300" height="34" fill="none" stroke="#0F3D2E" stroke-width="1.5"/>
+  <text x="78" y="75" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#0F3D2E">FICHA DE CORTE Nº 001</text>
+  <text x="384" y="75" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#1B4B3A">POLO CALÇADISTA · FRANCA-SP</text>
+</g>
+<text x="60" y="190" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" fill="#0F3D2E" class="in d2">O fim de um ciclo.</text>
+<text x="60" y="282" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="84" font-style="italic" fill="#1B4B3A" class="in d3">O começo <tspan fill="#D97706">de outro.</tspan></text>
+<g class="in d4">
+  <text x="64" y="350" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5" fill="#1B4B3A">MATERIAL: sobra industrial  ·  DESTINO: quem cria</text>
+</g>
+
+<g class="stamp">
+  <rect x="570" y="314" width="290" height="52" rx="6" fill="none" stroke="#B4361C" stroke-width="4"/>
+  <text x="715" y="350" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="24" font-weight="700" letter-spacing="5" fill="#B4361C" text-anchor="middle">REAPROVEITADO</text>
+</g>
+
+<path d="M960 0V40" stroke="#0F3D2E" stroke-width="2"/>
+<g class="tag">
+  <path d="M960 40 L1060 110 L1060 330 Q1060 350 1040 350 L880 350 Q860 350 860 330 L860 110 Z" fill="url(#couro)"/>
+  <path d="M960 58 L1046 118 L1046 326 Q1046 336 1036 336 L884 336 Q874 336 874 326 L874 118 Z" fill="none" stroke="#F3D9B8" stroke-width="2" stroke-dasharray="7 6" opacity=".8"/>
+  <circle cx="960" cy="86" r="11" fill="#EFE6D2" stroke="#F3D9B8" stroke-width="3"/>
+  <g transform="translate(921 140) scale(1.65)"><path d="M22 5a19 19 0 0 1 17 10M43 22a19 19 0 0 1-10 17M26 43A19 19 0 0 1 9 33M5 26A19 19 0 0 1 15 9" stroke="#F3D9B8" stroke-width="5" fill="none"/><path d="m34 5 8 13-15-2 7-11ZM43 34l-13 8 2-15 11 7ZM14 43 6 30l15 2-7 11ZM5 14l13-8-2 15-11-7Z" fill="#F3D9B8"/></g>
+  <text x="960" y="268" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="27" fill="#F8E7CF" text-anchor="middle">reaproveita<tspan fill="#FBBF24">.</tspan></text>
+  <text x="960" y="298" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="6" fill="#F3D9B8" text-anchor="middle">FRANCA</text>
+</g>
+
+<path d="M40 404H1160" stroke="#0F3D2E" stroke-width="2"/>
+<path d="M64 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="64" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">33</text><path d="M109 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M154 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="154" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">34</text><path d="M199 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M244 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="244" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">35</text><path d="M289 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M334 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="334" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">36</text><path d="M379 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M424 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="424" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">37</text><path d="M469 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M514 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="514" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">38</text><path d="M559 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M604 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="604" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">39</text><path d="M649 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M694 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="694" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">40</text><path d="M739 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M784 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="784" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">41</text><path d="M829 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M874 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="874" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">42</text><path d="M919 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M964 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="964" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">43</text><path d="M1009 404v7" stroke="#0F3D2E" stroke-width="1.5"/><path d="M1054 404v14" stroke="#0F3D2E" stroke-width="2"/><text x="1054" y="440" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" fill="#1B4B3A" text-anchor="middle">44</text>
+<g class="foot"><path d="M50 392c10-12 34-12 40 0z" fill="#D97706"/></g>
+<path class="cut" d="M40 458H1160" stroke="#1B4B3A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

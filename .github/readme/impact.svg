@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="22 kg de CO2 equivalem a uma árvore por um ano; 135 litros equivalem a um banho de 15 minutos">
+<style>
+.trunk{transform-origin:330px 240px;transform:scaleY(0);animation:grow 1s ease-out .3s forwards}
+.leaf{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.6,.5,1) forwards}
+.l1{animation-delay:1.1s}.l2{animation-delay:1.3s}.l3{animation-delay:1.5s}
+.sway{transform-origin:330px 240px;animation:sway 4s ease-in-out 2s infinite}
+@keyframes grow{to{transform:scaleY(1)}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes drop{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(52px);opacity:0}}
+@keyframes blink{50%{opacity:.25}}
+</style>
+<rect width="1200" height="300" rx="16" fill="#0F3D2E"/>
+<text x="48" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#BEC9B8">CADA PEDIDO FINALIZADO VIRA</text>
+<circle cx="335" cy="45" r="5" fill="#D97706" style="animation:blink 1.2s infinite"/>
+
+<path d="M120 240H1080" stroke="#1F5241" stroke-width="2"/>
+<g class="sway">
+  <rect class="trunk" x="324" y="170" width="12" height="70" rx="4" fill="#9A532B"/>
+  <circle class="leaf l1" cx="306" cy="160" r="30" fill="#4F9A72"/>
+  <circle class="leaf l2" cx="356" cy="150" r="34" fill="#7FC7A0"/>
+  <circle class="leaf l3" cx="330" cy="120" r="32" fill="#9ED6B6"/>
+</g>
+<text x="420" y="150" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#FAF9F5">22 kg</text>
+<text x="420" y="182" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1.5" fill="#BEC9B8">de CO₂ evitados =</text>
+<text x="420" y="214" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#FBBF24">1 árvore trabalhando por um ano</text>
+
+<path d="M700 100h120v12H700z" fill="#BEC9B8"/><path d="M756 70h8v32h-8z" fill="#BEC9B8"/>
+<path d="M708 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 0.00s infinite"/><path d="M728 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 0.23s infinite"/><path d="M748 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 0.46s infinite"/><path d="M768 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 0.69s infinite"/><path d="M788 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 0.92s infinite"/><path d="M808 120q6 10 0 14q-6-4 0-14z" fill="#9ED6B6" style="animation:drop 1.4s linear 1.15s infinite"/>
+<text x="990" y="150" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#FAF9F5" text-anchor="middle">135 L</text>
+<text x="990" y="182" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1.5" fill="#BEC9B8" text-anchor="middle">de água poupados =</text>
+<text x="990" y="214" font-family="Gelasio, Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#FBBF24" text-anchor="middle">1 banho de 15 minutos</text>
+<text x="48" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="12" fill="#7FA08E">valores estimados pela regra fixa da plataforma: peso × tipo de material</text>
+</svg>
