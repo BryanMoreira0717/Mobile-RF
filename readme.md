@@ -11,6 +11,16 @@ O Reaproveita Franca leva esse retalho da fábrica até as mãos de quem cria.
 
 </div>
 
+<a href="https://github.com/BryanMoreira0717/Mobile-RF/releases/latest/download/ReaproveitaFranca.apk"><img src="./.github/readme/install.svg" width="100%" alt="Baixar o app Reaproveita Franca para Android (APK, última versão)"/></a>
+
+<div align="center">
+<sub>
+<a href="https://github.com/BryanMoreira0717/Mobile-RF/releases/latest/download/ReaproveitaFranca.apk"><b>Baixar APK</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/BryanMoreira0717/Mobile-RF/releases">todas as versões</a> &nbsp;·&nbsp;
+no Android, permita instalar de fonte desconhecida se ele pedir
+</sub>
+</div>
+
 <img src="./.github/readme/stitch.svg" width="100%" alt=""/>
 
 ## № 01 — O retalho
@@ -126,6 +136,8 @@ App nativo para **Android e iOS** feito com Expo. É onde a empresa fotografa e 
 | Temas claro, escuro e **retrô** | `src/theme/colors.js` |
 
 ## № 08 — Como rodar o Mobile
+
+> **Só quer usar o app?** Baixe o [APK da última versão](https://github.com/BryanMoreira0717/Mobile-RF/releases/latest/download/ReaproveitaFranca.apk) e instale no Android. O resto desta seção é para quem vai mexer no código.
 
 **Precisa de:** Node.js LTS e o app **Expo Go** no celular (ou um emulador Android/iOS).
 
